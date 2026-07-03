@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Security</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#0d1117;
+            color:white;
+        }
+
+        header{
+            background:#161b22;
+            padding:20px;
+            text-align:center;
+            border-bottom:3px solid #00ff99;
+        }
+
+        header h1{
+            color:#00ff99;
+            font-size:40px;
+        }
+
+        nav{
+            background:#21262d;
+            text-align:center;
+            padding:15px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#00ff99;
+        }
+
+        .hero{
+            text-align:center;
+            padding:80px 20px;
+            background:linear-gradient(to right,#000428,#004e92);
+        }
+
+        .hero h2{
+            font-size:45px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            background:#00ff99;
+            color:black;
+            padding:15px 30px;
+            text-decoration:none;
+            border-radius:5px;
+            font-weight:bold;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            padding:50px 0;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:#161b22;
+            width:30%;
+            padding:25px;
+            border-radius:10px;
+            margin-top:20px;
+            text-align:center;
+            border:2px solid #00ff99;
+        }
+
+        .card h3{
+            color:#00ff99;
+            margin-bottom:15px;
+        }
+
+        footer{
+            background:#161b22;
+            text-align:center;
+            padding:20px;
+            margin-top:50px;
+        }
+
+        @media(max-width:768px){
+            .card{
+                width:100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CYBER SECURITY</h1>
+    <p>Protecting Data | Networks | Systems</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Projects</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to Cyber Security</h2>
+    <p>Secure Your Digital World with Advanced Cyber Protection.</p>
+
+    <a href="#" class="btn">Learn More</a>
+</section>
+
+<div class="container">
+
+    <h2 style="text-align:center;color:#00ff99;margin-bottom:30px;">
+        Our Services
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Network Security</h3>
+            <p>
+                Protect computer networks from unauthorized access,
+                attacks, malware, and cyber threats.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Ethical Hacking</h3>
+            <p>
+                Identify vulnerabilities using penetration testing
+                before hackers can exploit them.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Data Protection</h3>
+            <p>
+                Secure confidential information using encryption,
+                authentication, and access control.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Cyber Security Sample Website | Designed by Your Name</p>
+</footer>
+
+</body>
+</html>
